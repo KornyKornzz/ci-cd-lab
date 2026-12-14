@@ -1,4 +1,4 @@
 from app import greet
 
 def test_greet():
-    assert greet() == "CI/CD Pipeline Successful!"  # nosec B101
+    assert greet() == "CI/CD Pipeline Successfully Updated!"  # nosec B101
